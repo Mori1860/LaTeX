@@ -1,0 +1,75 @@
+\documentclass[11pt,a4paper]{article} % Standard article for papers, reports
+\usepackage[utf8]{inputenc}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{caption}
+\usepackage[margin=1in]{geometry} % Equal 1-inch margins
+\usepackage{booktabs}
+
+
+\title{Comrades Marathon Analysis}
+\author{Morteza Bakhtiari}
+
+\date{May 30, 2025}
+
+\begin{document}
+
+\maketitle
+
+\section{Exercise II: Data Description}
+The dataset contains results from the Comrades Marathon, an ultramarathon race. It includes variables like runner ID, name, country, year, finishing time, overall place, and other performance metrics. We aggregated the data by country and year to analyze average performance metrics.
+
+\section{Exercise III: Analysis}
+\subsection{Summary Statistics}
+\begin{table}[ht]
+\centering
+\caption{Summary Statistics of Aggregated Variables}
+\begin{tabular}{ll}
+  \toprule
+Statistic & Value \\ 
+  \midrule
+avg\_time.Mean & 34784.57 \\ 
+avg\_time.SD & 4238.24 \\ 
+avg\_time.Min & 19811 \\ 
+avg\_time.Max & 43094 \\ 
+... & ... \\ 
+  \bottomrule
+\end{tabular}
+\end{table}
+
+
+\subsection{Regression Results}
+\begin{table}[h]
+\centering
+\caption{Regression Results}
+\input{regression_results.tex}
+\end{table}
+
+\newpage % starts new page
+\subsection{Visualizations}
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.8\textwidth]{time_plot.png}
+\caption{Average Finishing Time by Country Over Years}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.8\textwidth]{participation_plot.png}
+\caption{Participation Trends by Top Countries}
+\end{figure}
+
+\end{document}\documentclass{article}
+\usepackage{graphicx} % Required for inserting images
+
+\title{ProblemSet4}
+\author{morteza bakhtiari}
+\date{May 2025}
+
+\begin{document}
+
+\maketitle
+
+\section{Introduction}
+
+\end{document}
